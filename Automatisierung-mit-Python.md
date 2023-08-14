@@ -1,8 +1,7 @@
-# Einlesen der Spieltabellen von fussball.de
+# Einlesen der Spieltabellen
 
+Die Tabellen werden mithilfe von <BeautifulSoup> eingelesen und die erste Tabelle extrahiert.
 
-# Bilder komprimieren und in den Webspace kopieren
+# Bilder komprimieren
 
-# Suche nach kaputten Links auf den Unterseiten
-
-#
+## Suche nach kaputten Links

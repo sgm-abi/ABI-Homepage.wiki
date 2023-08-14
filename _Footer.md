@@ -1,2 +1,2 @@
-Sandra Ebert
-webmaster@sgm-abi.de
+SGM ABI Kinder- und Jugendfußball e.V.
+https://sgm-abi.de

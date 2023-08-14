@@ -5,7 +5,7 @@ Das sgm-abi Konto bei GitHub wurde als public deklariert. Ein privates GitHub ka
 
     ToDo: 
     - protected branch?
-    - > Was heißt das jetzt fürs Teilen
+    - Was heißt das jetzt fürs Teilen
 
 # Organisation
 
@@ -16,3 +16,4 @@ Das sgm-abi Konto bei GitHub wurde als public deklariert. Ein privates GitHub ka
 
 + Contributors
 + MFA (2FA)
++ Konflikte lösen

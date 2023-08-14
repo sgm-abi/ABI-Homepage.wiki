@@ -10,9 +10,9 @@ Das sgm-abi Konto bei GitHub wurde als public deklariert. Ein privates GitHub ka
 # Organisation
 
 - Warum brauchen wir das?
-- Verbindung für Jira?
+- Verbindung für Jira
 
 # Sicherheit und Zugang
 
-> Contributors
-> MFA (2FA)
++ Contributors
++ MFA (2FA)

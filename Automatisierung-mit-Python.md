@@ -1,7 +1,7 @@
-## Einlesen der Spieltabellen
+# Einlesen der Spieltabellen
 
-Die Tabellen werden mithilfe von `BeautifulSoup` eingelesen und die erste Tabelle extrahiert.
+Die Spieltabellen für die A-D-Jugend werden mithilfe von `BeautifulSoup` auf fussball.de eingelesen. Dabei wird für jedes Team die jeweils erste Tabelle extrahiert. 
 
-## Bilder komprimieren
+# Bilder komprimieren
 
-## Suche nach kaputten Links
+# Suche nach kaputten Links

@@ -5,8 +5,7 @@ Das sgm-abi Konto bei GitHub wurde als public deklariert. Ein privates GitHub ka
 
     ToDo: 
     - protected branch?
-    - Was heißt das jetzt fürs Teilen
-    - **Lizenzdatei** muss noch hinzugefügt werden!!! 
+    - Lizenzdatei muss noch hinzugefügt werden!!! 
 
 # Organisation
 

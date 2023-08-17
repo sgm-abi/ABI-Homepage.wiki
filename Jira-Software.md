@@ -1,6 +1,6 @@
 Das Repository `ABI-Homepage` ist mit dem Jira Account [https://sgm-abi-fussball.atlassian.net](https://sgm-abi-fussball.atlassian.net/jira/software/projects/ABI/boards/1) verknüpft. Jede Änderung (=commit) sollte idealerweise an eine Ticket-ID vom Board geknüpft werden.
 
-# Kanban Board
+# SCRUM Board
 
 # Backlog
 

@@ -12,3 +12,6 @@ Ich habe mal meine Erfahrungen und Erkenntnisse der letzten Monate bzgl. Instagr
 
 
 Grundsätzlich gilt aber _ein_ Post ist immer besser als _kein_ Post ob man jetzt obige Dinge berücksichtigt oder nicht. Denn jeder Post bringt im Schnitt 1-2 neue Follower.
+
+Weiter führende Links:
+- [Instagram recommendation algorithm ](https://blog.quastor.org/p/engineering-behind-instagrams-recommendation-algorithm?utm_source=tldrwebdev)

@@ -15,3 +15,4 @@ Grundsätzlich gilt aber _ein_ Post ist immer besser als _kein_ Post ob man jetz
 
 Weiter führende Links:
 - [Instagram recommendation algorithm ](https://blog.quastor.org/p/engineering-behind-instagrams-recommendation-algorithm?utm_source=tldrwebdev)
+- [Engineering behind Instagram by Meta Machine Learners](https://engineering.fb.com/2023/08/09/ml-applications/scaling-instagram-explore-recommendations-system/?utm_source=blog.quastor.org&utm_medium=referral&utm_campaign=the-engineering-behind-instagram-s-recommendation-algorithm)
